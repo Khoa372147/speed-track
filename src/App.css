@@ -1,0 +1,81 @@
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --accent: #8b5cf6;
+  --text: #f8fafc;
+  --danger: #ef4444;
+  --success: #22c55e;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  padding: 20px;
+}
+
+/* Pillar 6 Guide */
+.guide {
+  background: var(--accent);
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.guide h2 { margin: 0 0 10px 0; }
+.steps { display: flex; gap: 20px; font-size: 0.9rem; }
+
+/* UX Buttons */
+.toolbar { display: flex; gap: 10px; margin-bottom: 20px; }
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-save { background: var(--success); color: white; }
+.btn-reset { background: var(--danger); color: white; margin-left: auto; }
+
+/* Grid Layout (Pillar 5) */
+.app-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #0f172a;
+  border: 1px solid #475569;
+  color: white;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.time-row { display: flex; gap: 10px; }
+
+/* Table Styling */
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; color: var(--accent); padding-bottom: 10px; }
+td { padding: 8px 0; border-bottom: 1px solid #334155; }
+
+.slow { color: var(--danger); font-weight: bold; }
+.fast { color: var(--success); font-weight: bold; }
